@@ -1,49 +1,77 @@
 
-from app.agents.intent_node import intent_node
-from app.agents.graph import route_after_intent
+import pytest
+
+from app.agents.supervisor_node import supervisor_node
+from app.agents.graph import route_after_supervisor
 
 
-test_cases = [
-    {
-        "query": "Show HELIX-ORD-0001 details",
-        "expected_intent": "order_lookup",
-        "expected_route": "order",
-    },
-    {
-        "query": "Where is my package?",
-        "expected_intent": "delivery_tracking",
-        "expected_route": "order_response",
-    },
-    {
-        "query": "I need details about my order",
-        "expected_intent": "order_lookup",
-        "expected_route": "order_response",
-    },
-    {
-        "query": "What is your refund policy?",
-        "expected_intent": "policy_question",
-        "expected_route": "rag",
-    },
-    {
-        "query": "How can I contact support?",
-        "expected_intent": "general_support",
-        "expected_route": "rag",
-    },
-]
+@pytest.mark.parametrize(
+    "intent,order_number,expected_decision,expected_route",
+    [
+        (
+            "escalation",
+            "",
+            "delegate_to_escalation_agent",
+            "escalation",
+        ),
+        (
+            "order_lookup",
+            "HELIX-ORD-0001",
+            "delegate_to_order_agent",
+            "order",
+        ),
+        (
+            "delivery_tracking",
+            "HELIX-ORD-0002",
+            "delegate_to_order_agent",
+            "order",
+        ),
+        (
+            "order_lookup",
+            "",
+            "request_order_number",
+            "order_response",
+        ),
+        (
+            "delivery_tracking",
+            "",
+            "request_order_number",
+            "order_response",
+        ),
+        (
+            "policy_question",
+            "",
+            "delegate_to_policy_agent",
+            "rag",
+        ),
+        (
+            "general_support",
+            "",
+            "delegate_to_policy_agent",
+            "rag",
+        ),
+    ],
+)
+def test_supervisor_routing(
+    intent,
+    order_number,
+    expected_decision,
+    expected_route,
+):
+    state = {
+        "intent": intent,
+        "order_number": order_number,
+    }
 
+    result = supervisor_node(state)
 
-print("\nLANGGRAPH ROUTING TEST")
-print("=" * 60)
+    assert result["supervisor_decision"] == expected_decision
 
-for case in test_cases:
-    state = intent_node({"query": case["query"]})
-    route = route_after_intent(state)
+    updated_state = {
+        **state,
+        **result,
+    }
 
-    print("\nQuery:", case["query"])
-    print("Intent:", state["intent"])
-    print("Route:", route)
+    route = route_after_supervisor(updated_state)
 
-    assert state["intent"] == case["expected_intent"]
-    assert route == case["expected_route"]
-
-print("\nALL ROUTING TESTS PASSED")
+    assert route == expected_route
