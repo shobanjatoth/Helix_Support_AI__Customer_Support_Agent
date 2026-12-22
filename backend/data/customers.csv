@@ -1,0 +1,11 @@
+﻿customer_ref,email,full_name,phone,address,city,state,postal_code,country
+CUST-001,ananya.sharma@example.com,Ananya Sharma,8999999910,12 Lake View Road,Hyderabad,Telangana,500081,India
+CUST-002,arjun.reddy@example.com,Arjun Reddy,8999999911,8 Green Park Lane,Hyderabad,Telangana,500032,India
+CUST-003,meera.nair@example.com,Meera Nair,8999999912,44 Palm Street,Bengaluru,Karnataka,560001,India
+CUST-004,rohan.mehta@example.com,Rohan Mehta,8999999913,21 Sunrise Avenue,Mumbai,Maharashtra,400001,India
+CUST-005,sana.khan@example.com,Sana Khan,8999999914,17 River Road,Pune,Maharashtra,411001,India
+CUST-006,vikram.rao@example.com,Vikram Rao,8999999915,6 Hill Crest,Chennai,Tamil Nadu,600018,India
+CUST-007,isha.patel@example.com,Isha Patel,8999999916,32 Garden Enclave,Ahmedabad,Gujarat,380015,India
+CUST-008,kabir.verma@example.com,Kabir Verma,8999999917,19 Market Street,Delhi,Delhi,110001,India
+CUST-009,priya.iyer@example.com,Priya Iyer,8999999918,5 Temple Road,Kochi,Kerala,682016,India
+CUST-010,dev.malhotra@example.com,Dev Malhotra,8999999919,27 Tech Park Road,Hyderabad,Telangana,500084,India

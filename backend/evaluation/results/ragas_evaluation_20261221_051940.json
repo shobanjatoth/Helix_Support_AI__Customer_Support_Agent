@@ -1,0 +1,180 @@
+{
+    "project": "Helix Support AI",
+    "evaluation_type": "RAGAS",
+    "evaluation_timestamp": "2026-12-21T05:19:40.901229+00:00",
+    "input_file": "evaluation_20261220_191149.json",
+    "judge_provider": "Groq",
+    "judge_model": "openai/gpt-oss-120b",
+    "embedding_provider": "Google Gemini",
+    "embedding_model": "gemini-embedding-001",
+    "summary": {
+        "total_cases": 3,
+        "successful_cases": 3,
+        "failed_cases": 0,
+        "overall_average_score": 0.8062,
+        "metric_summary": {
+            "faithfulness": {
+                "average_score": 0.8045,
+                "successful_cases": 3,
+                "failed_cases": 0
+            },
+            "answer_relevancy": {
+                "average_score": 0.8634,
+                "successful_cases": 3,
+                "failed_cases": 0
+            },
+            "context_precision": {
+                "average_score": 0.8722,
+                "successful_cases": 3,
+                "failed_cases": 0
+            },
+            "context_recall": {
+                "average_score": 1.0,
+                "successful_cases": 3,
+                "failed_cases": 0
+            },
+            "answer_correctness": {
+                "average_score": 0.4907,
+                "successful_cases": 3,
+                "failed_cases": 0
+            }
+        }
+    },
+    "results": [
+        {
+            "test_case_id": "delivery_policy_001",
+            "user_input": "My order delivery is delayed. Can I receive compensation?",
+            "response": "**What the policy says**\n\n- The compensation policy is a **demonstration (synthetic) policy** for testing purposes and does not represent a real‑world merchant commitment. [Source 3]  \n- A **pre‑paid** order may be eligible for a coupon ₹100 (capped at ₹500 per month) **only if**:  \n  - The order is delivered **more than 3 calendar days after the latest estimated delivery date** recorded for the shipment. [Source 2][Source 3]  \n  - The delay is due to the delivery process (not caused by the customer). [Source 3]  \n  - The order has **not been cancelled or fully refunded**. [Source 1][Source 3]  \n  - The order is **not a Cash‑on‑Delivery (COD) order**, and the address supplied was correct. [Source 1]  \n- Compensation is **issued as a coupon** after an authorized support workflow confirms eligibility; agents must not promise a coupon before that confirmation. [Source 2][Source 5]  \n\n**What we need to check**\n\nTo determine whether you qualify for compensation, we must verify the following details for your order:\n\n1. Order number  \n2. Payment status (must be prepaid)  \n3. The **latest estimated delivery date** recorded by the carrier  \n4. The **actual delivery date** (or current status if still in transit)  \n5. Any carrier events that might explain the delay (e.g., missed attempts, address issues)  \n\nIf the delivery is more than 3 days late after the latest ETA and none of the exclusions apply, you could receive a ₹100 coupon (up to ₹500 per month).\n\n**Next steps**\n\nPlease provide the order number and, if possible, the latest ETA and the current delivery status shown in the tracking information. With that information we can verify eligibility and proceed with the appropriate workflow. If any of the required details are missing, we will need to escalate the case for further investigation.",
+            "reference": "A prepaid order may qualify for a one-time ₹100 coupon if it is delivered more than 3 calendar days after the latest estimated delivery date and the delay is attributable to the delivery process. The monthly cap is ₹500. Eligibility and exclusions must be checked before promising compensation.",
+            "retrieved_contexts": [
+                "Source 1\nDocument: 06 delivery delay compensation policy\nFile: 06_delivery_delay_compensation_policy.pdf\nPage: 1.0\n\nContent:\nbeen cancelled or refunded in full.\n3. Compensation amount\nEligible customers may receive a one-time coupon worth ₹100 for each qualifying delayed order. The coupon\nvalue is capped at ₹500 per customer in a calendar month. The demo workflow should apply the ₹100 standard\nvalue unless an authorized policy administrator changes the policy.\n4. Exclusions\nCompensation is not available for Cash on Delivery orders, customer-requested delivery holds, incorrect or\nincomplete addresses supplied by the customer, refused delivery, force majeure events, or delays caused by the\ncustomer being unavailable after a delivery attempt.\n5. Assessment\nCheck the order payment status, latest estimated delivery date, actual delivery date, carrier events,",
+                "Source 2\nDocument: 06 delivery delay compensation policy\nFile: 06_delivery_delay_compensation_policy.pdf\nPage: 1.0\n\nContent:\n5. Assessment\nCheck the order payment status, latest estimated delivery date, actual delivery date, carrier events,\ncancellation/refund status, and prior compensation records. Do not calculate eligibility from an outdated ETA if a\nnewer ETA exists.\n6. Before delivery\nIf the order is still in transit and the latest ETA has passed by more than 3 days, create a carrier escalation.\nCompensation should be assessed after delivery or after an authorized lost-shipment resolution, not merely\nbecause tracking is temporarily delayed.\n7. Approval and communication\nOnly an authorized support workflow may issue compensation. The agent must not promise a coupon before\neligibility and issuance are confirmed. Record the order number, reason, amount, and coupon reference.\n8. Example",
+                "Source 3\nDocument: 06 delivery delay compensation policy\nFile: 06_delivery_delay_compensation_policy.pdf\nPage: 1.0\n\nContent:\nDelivery Delay Compensation Policy\nHelix Store | Demo Knowledge Base Document | Version 1.0 | 11 December 2026\nDocument status: Synthetic sample policy for development, RAG retrieval, and agent evaluation. These terms are\nfictional and must not be presented as the terms of a real business.\n1. Purpose\nThis is a fictional, explicit compensation policy for testing the Helix Support AI delivery-delay workflow. It is not a\nreal merchant offer or legal commitment.\n2. Eligibility\nA prepaid order may qualify when it is delivered more than 3 calendar days after the latest estimated delivery\ndate recorded for that shipment, and the delay is attributable to the delivery process. The order must not have\nbeen cancelled or refunded in full.\n3. Compensation amount",
+                "Source 4\nDocument: 01 shipping and delivery policy\nFile: 01_shipping_and_delivery_policy.pdf\nPage: 1.0\n\nContent:\nThe carrier may make up to two delivery attempts. If the customer is unavailable, the carrier may record an\nattempted delivery and arrange another attempt. The customer should confirm that the delivery address and phone\nnumber are correct.\n6. Address changes\nAn address change can be requested before dispatch. Once the shipment has been handed to the carrier, Helix\nStore cannot guarantee an address change. Support should not promise a change unless the carrier confirms it.\n7. Delayed shipments\nIf tracking has not changed for more than 48 hours while in transit, support should raise a carrier investigation. If\nthe estimated delivery date has passed, check the latest carrier scan and apply the Delivery Delay Compensation\nPolicy where eligible.\n8. Lost or damaged shipments",
+                "Source 5\nDocument: 06 delivery delay compensation policy\nFile: 06_delivery_delay_compensation_policy.pdf\nPage: 1.0\n\nContent:\neligibility and issuance are confirmed. Record the order number, reason, amount, and coupon reference.\n8. Example\nIf the latest ETA is 10 December and the order is delivered on 14 December, the delivery is 4 calendar days late\nand may qualify if all other conditions are met. If delivered on 13 December, it is 3 days late and does not meet\nthe 'more than 3 days' threshold.\n9. Agent response\nExplain the recorded ETA and delivery date, the eligibility result, and any exclusion that applies. If dates or carrier\nevents are missing, state that eligibility cannot yet be confirmed and escalate for verification."
+            ],
+            "retrieved_chunks": 5,
+            "provider": "groq",
+            "model": "openai/gpt-oss-120b",
+            "metrics": {
+                "faithfulness": {
+                    "score": 0.875,
+                    "reason": null,
+                    "status": "success"
+                },
+                "answer_relevancy": {
+                    "score": 0.7744044834740257,
+                    "reason": null,
+                    "status": "success"
+                },
+                "context_precision": {
+                    "score": 0.699999999965,
+                    "reason": null,
+                    "status": "success"
+                },
+                "context_recall": {
+                    "score": 1.0,
+                    "reason": null,
+                    "status": "success"
+                },
+                "answer_correctness": {
+                    "score": 0.5257496794055454,
+                    "reason": null,
+                    "status": "success"
+                }
+            },
+            "average_score": 0.7750308325689143,
+            "status": "success"
+        },
+        {
+            "test_case_id": "delivery_policy_002",
+            "user_input": "My order is still in transit and the latest ETA passed yesterday. Can I get compensation now?",
+            "response": "I’m sorry you’re still waiting for your order.\n\n**What the policy says**\n\n- Compensation for a delayed shipment is **only assessed after the order is delivered** (or after an authorized lost‑shipment resolution). It is **not granted simply because the tracking is delayed** [Source 1].\n- The delay must be **more than 3 calendar days past the latest ETA** before a compensation case can be opened [Source 1], [Source 2].\n- Since the ETA passed only yesterday (less than 3 days overdue), the order does not yet meet the “more‑than‑3‑days” threshold, so compensation cannot be issued at this time.\n- If the shipment remains unchanged for a longer period (e.g., no carrier scan for 48 hours while in transit), you can ask support to **raise a carrier investigation** [Source 4].\n\n**Next steps you can take**\n\n- Keep an eye on the tracking updates.  \n- If the ETA passes by more than 3 days and the order is still not delivered, a carrier escalation can be created and eligibility for a ₹100 coupon (capped at ₹500 per month) can be assessed [Source 3].  \n- Should the delay extend further, feel free to contact support so we can verify the latest carrier events and, if appropriate, begin the compensation review.\n\nAt this moment, we can’t confirm compensation, but we’ll be happy to help you once the delivery date exceeds the 3‑day threshold. If you have any other questions, just let us know.",
+            "reference": "Compensation should be assessed after delivery or an authorized lost-shipment resolution. If the latest ETA has passed by more than 3 days while the order is still in transit, a carrier escalation should be created.",
+            "retrieved_contexts": [
+                "Source 1\nDocument: 06 delivery delay compensation policy\nFile: 06_delivery_delay_compensation_policy.pdf\nPage: 1.0\n\nContent:\n5. Assessment\nCheck the order payment status, latest estimated delivery date, actual delivery date, carrier events,\ncancellation/refund status, and prior compensation records. Do not calculate eligibility from an outdated ETA if a\nnewer ETA exists.\n6. Before delivery\nIf the order is still in transit and the latest ETA has passed by more than 3 days, create a carrier escalation.\nCompensation should be assessed after delivery or after an authorized lost-shipment resolution, not merely\nbecause tracking is temporarily delayed.\n7. Approval and communication\nOnly an authorized support workflow may issue compensation. The agent must not promise a coupon before\neligibility and issuance are confirmed. Record the order number, reason, amount, and coupon reference.\n8. Example",
+                "Source 2\nDocument: 06 delivery delay compensation policy\nFile: 06_delivery_delay_compensation_policy.pdf\nPage: 1.0\n\nContent:\neligibility and issuance are confirmed. Record the order number, reason, amount, and coupon reference.\n8. Example\nIf the latest ETA is 10 December and the order is delivered on 14 December, the delivery is 4 calendar days late\nand may qualify if all other conditions are met. If delivered on 13 December, it is 3 days late and does not meet\nthe 'more than 3 days' threshold.\n9. Agent response\nExplain the recorded ETA and delivery date, the eligibility result, and any exclusion that applies. If dates or carrier\nevents are missing, state that eligibility cannot yet be confirmed and escalate for verification.",
+                "Source 3\nDocument: 06 delivery delay compensation policy\nFile: 06_delivery_delay_compensation_policy.pdf\nPage: 1.0\n\nContent:\nbeen cancelled or refunded in full.\n3. Compensation amount\nEligible customers may receive a one-time coupon worth ₹100 for each qualifying delayed order. The coupon\nvalue is capped at ₹500 per customer in a calendar month. The demo workflow should apply the ₹100 standard\nvalue unless an authorized policy administrator changes the policy.\n4. Exclusions\nCompensation is not available for Cash on Delivery orders, customer-requested delivery holds, incorrect or\nincomplete addresses supplied by the customer, refused delivery, force majeure events, or delays caused by the\ncustomer being unavailable after a delivery attempt.\n5. Assessment\nCheck the order payment status, latest estimated delivery date, actual delivery date, carrier events,",
+                "Source 4\nDocument: 01 shipping and delivery policy\nFile: 01_shipping_and_delivery_policy.pdf\nPage: 1.0\n\nContent:\nThe carrier may make up to two delivery attempts. If the customer is unavailable, the carrier may record an\nattempted delivery and arrange another attempt. The customer should confirm that the delivery address and phone\nnumber are correct.\n6. Address changes\nAn address change can be requested before dispatch. Once the shipment has been handed to the carrier, Helix\nStore cannot guarantee an address change. Support should not promise a change unless the carrier confirms it.\n7. Delayed shipments\nIf tracking has not changed for more than 48 hours while in transit, support should raise a carrier investigation. If\nthe estimated delivery date has passed, check the latest carrier scan and apply the Delivery Delay Compensation\nPolicy where eligible.\n8. Lost or damaged shipments",
+                "Source 5\nDocument: 03 order cancellation policy\nFile: 03_order_cancellation_policy.pdf\nPage: 1.0\n\nContent:\nOnce an order is Shipped or In Transit, standard cancellation is not available. The customer may refuse delivery\nwhere the carrier supports it or request a return after delivery under the Returns and Refunds Policy.\n4. Cancellation confirmation\nA cancellation request is not a completed cancellation. Support must check the current order status and confirm\nthe final status after the cancellation operation succeeds.\n5. Payment reversal\nFor prepaid orders, an approved cancellation triggers a refund to the original payment method. The payment\nprovider may take 5–10 business days to reflect the credit after processing. Cash-on-delivery orders that were not\ncollected generally do not require a payment refund.\n6. Partial cancellation"
+            ],
+            "retrieved_chunks": 5,
+            "provider": "groq",
+            "model": "openai/gpt-oss-120b",
+            "metrics": {
+                "faithfulness": {
+                    "score": 0.5384615384615384,
+                    "reason": null,
+                    "status": "success"
+                },
+                "answer_relevancy": {
+                    "score": 0.850768048672493,
+                    "reason": null,
+                    "status": "success"
+                },
+                "context_precision": {
+                    "score": 0.9166666666361111,
+                    "reason": null,
+                    "status": "success"
+                },
+                "context_recall": {
+                    "score": 1.0,
+                    "reason": null,
+                    "status": "success"
+                },
+                "answer_correctness": {
+                    "score": 0.4204258168552216,
+                    "reason": null,
+                    "status": "success"
+                }
+            },
+            "average_score": 0.7452644141250728,
+            "status": "success"
+        },
+        {
+            "test_case_id": "delivery_policy_003",
+            "user_input": "Are cash on delivery orders eligible for delivery delay compensation?",
+            "response": "No. According to the demonstration Delivery Delay Compensation Policy, cash‑on‑delivery (COD) orders are listed as an exclusion—COD orders are not eligible for delivery‑delay compensation[Source 1]. This is a synthetic demo policy and not a real‑world merchant commitment.",
+            "reference": "No. Cash on Delivery orders are excluded from the delivery delay compensation policy.",
+            "retrieved_contexts": [
+                "Source 1\nDocument: 06 delivery delay compensation policy\nFile: 06_delivery_delay_compensation_policy.pdf\nPage: 1.0\n\nContent:\nbeen cancelled or refunded in full.\n3. Compensation amount\nEligible customers may receive a one-time coupon worth ₹100 for each qualifying delayed order. The coupon\nvalue is capped at ₹500 per customer in a calendar month. The demo workflow should apply the ₹100 standard\nvalue unless an authorized policy administrator changes the policy.\n4. Exclusions\nCompensation is not available for Cash on Delivery orders, customer-requested delivery holds, incorrect or\nincomplete addresses supplied by the customer, refused delivery, force majeure events, or delays caused by the\ncustomer being unavailable after a delivery attempt.\n5. Assessment\nCheck the order payment status, latest estimated delivery date, actual delivery date, carrier events,",
+                "Source 2\nDocument: 06 delivery delay compensation policy\nFile: 06_delivery_delay_compensation_policy.pdf\nPage: 1.0\n\nContent:\nDelivery Delay Compensation Policy\nHelix Store | Demo Knowledge Base Document | Version 1.0 | 11 December 2026\nDocument status: Synthetic sample policy for development, RAG retrieval, and agent evaluation. These terms are\nfictional and must not be presented as the terms of a real business.\n1. Purpose\nThis is a fictional, explicit compensation policy for testing the Helix Support AI delivery-delay workflow. It is not a\nreal merchant offer or legal commitment.\n2. Eligibility\nA prepaid order may qualify when it is delivered more than 3 calendar days after the latest estimated delivery\ndate recorded for that shipment, and the delay is attributable to the delivery process. The order must not have\nbeen cancelled or refunded in full.\n3. Compensation amount",
+                "Source 3\nDocument: 06 delivery delay compensation policy\nFile: 06_delivery_delay_compensation_policy.pdf\nPage: 1.0\n\nContent:\n5. Assessment\nCheck the order payment status, latest estimated delivery date, actual delivery date, carrier events,\ncancellation/refund status, and prior compensation records. Do not calculate eligibility from an outdated ETA if a\nnewer ETA exists.\n6. Before delivery\nIf the order is still in transit and the latest ETA has passed by more than 3 days, create a carrier escalation.\nCompensation should be assessed after delivery or after an authorized lost-shipment resolution, not merely\nbecause tracking is temporarily delayed.\n7. Approval and communication\nOnly an authorized support workflow may issue compensation. The agent must not promise a coupon before\neligibility and issuance are confirmed. Record the order number, reason, amount, and coupon reference.\n8. Example",
+                "Source 4\nDocument: 03 order cancellation policy\nFile: 03_order_cancellation_policy.pdf\nPage: 1.0\n\nContent:\nOnce an order is Shipped or In Transit, standard cancellation is not available. The customer may refuse delivery\nwhere the carrier supports it or request a return after delivery under the Returns and Refunds Policy.\n4. Cancellation confirmation\nA cancellation request is not a completed cancellation. Support must check the current order status and confirm\nthe final status after the cancellation operation succeeds.\n5. Payment reversal\nFor prepaid orders, an approved cancellation triggers a refund to the original payment method. The payment\nprovider may take 5–10 business days to reflect the credit after processing. Cash-on-delivery orders that were not\ncollected generally do not require a payment refund.\n6. Partial cancellation",
+                "Source 5\nDocument: 01 shipping and delivery policy\nFile: 01_shipping_and_delivery_policy.pdf\nPage: 1.0\n\nContent:\nThe carrier may make up to two delivery attempts. If the customer is unavailable, the carrier may record an\nattempted delivery and arrange another attempt. The customer should confirm that the delivery address and phone\nnumber are correct.\n6. Address changes\nAn address change can be requested before dispatch. Once the shipment has been handed to the carrier, Helix\nStore cannot guarantee an address change. Support should not promise a change unless the carrier confirms it.\n7. Delayed shipments\nIf tracking has not changed for more than 48 hours while in transit, support should raise a carrier investigation. If\nthe estimated delivery date has passed, check the latest carrier scan and apply the Delivery Delay Compensation\nPolicy where eligible.\n8. Lost or damaged shipments"
+            ],
+            "retrieved_chunks": 5,
+            "provider": "groq",
+            "model": "openai/gpt-oss-120b",
+            "metrics": {
+                "faithfulness": {
+                    "score": 1.0,
+                    "reason": null,
+                    "status": "success"
+                },
+                "answer_relevancy": {
+                    "score": 0.9650870460978173,
+                    "reason": null,
+                    "status": "success"
+                },
+                "context_precision": {
+                    "score": 0.99999999995,
+                    "reason": null,
+                    "status": "success"
+                },
+                "context_recall": {
+                    "score": 1.0,
+                    "reason": null,
+                    "status": "success"
+                },
+                "answer_correctness": {
+                    "score": 0.5260377170631494,
+                    "reason": null,
+                    "status": "success"
+                }
+            },
+            "average_score": 0.8982249526221934,
+            "status": "success"
+        }
+    ]
+}

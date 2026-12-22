@@ -1,0 +1,114 @@
+{
+    "evaluation": "escalation",
+    "timestamp": "2026-12-21T05:59:25.859864+00:00",
+    "overall_metrics": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0,
+        "accuracy": 1.0
+    },
+    "category_metrics": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "accuracy": 1.0
+    },
+    "information_metrics": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "accuracy": 1.0
+    },
+    "escalation_metrics": {
+        "total": 7,
+        "passed": 7,
+        "failed": 0,
+        "accuracy": 1.0
+    },
+    "category_results": [
+        {
+            "test": "Delivery delay",
+            "expected": "delivery",
+            "actual": "delivery",
+            "passed": true
+        },
+        {
+            "test": "Refund request",
+            "expected": "refund",
+            "actual": "refund",
+            "passed": true
+        },
+        {
+            "test": "Payment issue",
+            "expected": "payment",
+            "actual": "payment",
+            "passed": true
+        },
+        {
+            "test": "Product issue",
+            "expected": "product",
+            "actual": "product",
+            "passed": true
+        },
+        {
+            "test": "General issue",
+            "expected": "general",
+            "actual": "general",
+            "passed": true
+        }
+    ],
+    "information_results": [
+        {
+            "test": "Missing customer ID",
+            "ticket_created": false,
+            "error": "Missing authenticated user or chat session.",
+            "passed": true
+        },
+        {
+            "test": "Missing chat session ID",
+            "ticket_created": false,
+            "error": "Missing authenticated user or chat session.",
+            "passed": true
+        }
+    ],
+    "escalation_results": [
+        {
+            "test": "New escalation ticket creation",
+            "passed": true,
+            "ticket_number": "HELIX-TKT-DB8BA53D6226",
+            "error": ""
+        },
+        {
+            "test": "Ticket associated with correct customer",
+            "passed": true
+        },
+        {
+            "test": "Ticket associated with correct order",
+            "passed": true
+        },
+        {
+            "test": "Active support agent assignment",
+            "passed": true,
+            "details": "Assigned to an active support agent."
+        },
+        {
+            "test": "Existing ticket reuse",
+            "passed": true,
+            "first_ticket_id": "472cf20b-c8fa-46c5-a7d5-3cdba3a20bec",
+            "second_ticket_id": "472cf20b-c8fa-46c5-a7d5-3cdba3a20bec",
+            "reuse_message_present": true,
+            "error": ""
+        },
+        {
+            "test": "Duplicate ticket prevention",
+            "passed": true,
+            "tickets_in_session": 1
+        },
+        {
+            "test": "Reject another customer's order",
+            "passed": true,
+            "tickets_created": 0,
+            "error": "Order not found or not owned by customer."
+        }
+    ]
+}

@@ -1,0 +1,47 @@
+﻿tracking_number,status,location,description,event_time
+HLXTRK000001,processing,Warehouse,Order packed and ready for dispatch,2026-11-15T10:30:00+05:30
+HLXTRK000001,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-16T10:30:00+05:30
+HLXTRK000001,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-17T10:30:00+05:30
+HLXTRK000001,delivered,Hyderabad,Shipment delivered successfully,2026-11-20T10:30:00+05:30
+HLXTRK000002,processing,Warehouse,Order packed and ready for dispatch,2026-11-16T10:30:00+05:30
+HLXTRK000002,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-17T10:30:00+05:30
+HLXTRK000002,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-18T10:30:00+05:30
+HLXTRK000002,delivered,Hyderabad,Shipment delivered successfully,2026-11-21T10:30:00+05:30
+HLXTRK000003,processing,Warehouse,Order packed and ready for dispatch,2026-11-17T10:30:00+05:30
+HLXTRK000003,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-18T10:30:00+05:30
+HLXTRK000003,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-19T10:30:00+05:30
+HLXTRK000004,processing,Warehouse,Order packed and ready for dispatch,2026-11-18T10:30:00+05:30
+HLXTRK000004,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-19T10:30:00+05:30
+HLXTRK000004,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-20T10:30:00+05:30
+HLXTRK000005,processing,Warehouse,Order packed and ready for dispatch,2026-11-19T10:30:00+05:30
+HLXTRK000005,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-20T10:30:00+05:30
+HLXTRK000005,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-21T10:30:00+05:30
+HLXTRK000007,processing,Warehouse,Order packed and ready for dispatch,2026-11-21T10:30:00+05:30
+HLXTRK000007,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-22T10:30:00+05:30
+HLXTRK000007,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-23T10:30:00+05:30
+HLXTRK000007,delivered,Ahmedabad,Shipment delivered successfully,2026-11-26T10:30:00+05:30
+HLXTRK000008,processing,Warehouse,Order packed and ready for dispatch,2026-11-22T10:30:00+05:30
+HLXTRK000008,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-23T10:30:00+05:30
+HLXTRK000008,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-24T10:30:00+05:30
+HLXTRK000008,out_for_delivery,Delhi,Shipment is out for delivery,2026-12-10T10:30:00+05:30
+HLXTRK000010,processing,Warehouse,Order packed and ready for dispatch,2026-11-24T10:30:00+05:30
+HLXTRK000010,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-25T10:30:00+05:30
+HLXTRK000010,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-26T10:30:00+05:30
+HLXTRK000010,delivered,Hyderabad,Shipment delivered successfully,2026-11-29T10:30:00+05:30
+HLXTRK000011,processing,Warehouse,Order packed and ready for dispatch,2026-11-25T10:30:00+05:30
+HLXTRK000011,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-26T10:30:00+05:30
+HLXTRK000011,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-27T10:30:00+05:30
+HLXTRK000012,processing,Warehouse,Order packed and ready for dispatch,2026-11-26T10:30:00+05:30
+HLXTRK000012,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-27T10:30:00+05:30
+HLXTRK000012,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-28T10:30:00+05:30
+HLXTRK000012,delivered,Hyderabad,Shipment delivered successfully,2026-12-01T10:30:00+05:30
+HLXTRK000013,processing,Warehouse,Order packed and ready for dispatch,2026-11-27T10:30:00+05:30
+HLXTRK000013,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-28T10:30:00+05:30
+HLXTRK000013,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-29T10:30:00+05:30
+HLXTRK000014,processing,Warehouse,Order packed and ready for dispatch,2026-11-28T10:30:00+05:30
+HLXTRK000014,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-29T10:30:00+05:30
+HLXTRK000014,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-11-30T10:30:00+05:30
+HLXTRK000015,processing,Warehouse,Order packed and ready for dispatch,2026-11-29T10:30:00+05:30
+HLXTRK000015,shipped,Hyderabad Distribution Centre,Shipment handed to carrier,2026-11-30T10:30:00+05:30
+HLXTRK000015,in_transit,Regional Hub,Shipment is moving through the carrier network,2026-12-01T10:30:00+05:30
+HLXTRK000015,delivered,Pune,Shipment delivered successfully,2026-12-04T10:30:00+05:30

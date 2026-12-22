@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+backend/.env	
+frontend/.env	
+snid/
+frontend/node_modules/	
+frontend/dist/
+prometheus-3.17.0.windows-amd64/
+
+# Demo user credentials
+backend/data/users.csv

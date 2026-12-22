@@ -1,0 +1,185 @@
+{
+    "project": "Helix Support AI",
+    "evaluation_type": "Custom Agent Evaluation",
+    "evaluation_timestamp": "2026-12-21T05:43:52.744527+00:00",
+    "metrics": {
+        "intent_classification": {
+            "total_cases": 6,
+            "correct_predictions": 4,
+            "incorrect_predictions": 2,
+            "accuracy": 0.6667,
+            "per_intent": {
+                "delivery_tracking": {
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "f1_score": 0.0,
+                    "support": 0
+                },
+                "escalation": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1_score": 1.0,
+                    "support": 2
+                },
+                "general_support": {
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "f1_score": 0.0,
+                    "support": 0
+                },
+                "order_lookup": {
+                    "precision": 0.3333,
+                    "recall": 1.0,
+                    "f1_score": 0.5,
+                    "support": 1
+                },
+                "policy_question": {
+                    "precision": 1.0,
+                    "recall": 0.3333,
+                    "f1_score": 0.5,
+                    "support": 3
+                }
+            },
+            "confusion_matrix": {
+                "delivery_tracking": {
+                    "delivery_tracking": 0,
+                    "escalation": 0,
+                    "general_support": 0,
+                    "order_lookup": 0,
+                    "policy_question": 0
+                },
+                "escalation": {
+                    "delivery_tracking": 0,
+                    "escalation": 2,
+                    "general_support": 0,
+                    "order_lookup": 0,
+                    "policy_question": 0
+                },
+                "general_support": {
+                    "delivery_tracking": 0,
+                    "escalation": 0,
+                    "general_support": 0,
+                    "order_lookup": 0,
+                    "policy_question": 0
+                },
+                "order_lookup": {
+                    "delivery_tracking": 0,
+                    "escalation": 0,
+                    "general_support": 0,
+                    "order_lookup": 1,
+                    "policy_question": 0
+                },
+                "policy_question": {
+                    "delivery_tracking": 0,
+                    "escalation": 0,
+                    "general_support": 0,
+                    "order_lookup": 2,
+                    "policy_question": 1
+                }
+            }
+        },
+        "tool_selection": {
+            "total_cases": 6,
+            "correct_predictions": 4,
+            "incorrect_predictions": 2,
+            "accuracy": 0.6667,
+            "route_details": {
+                "rag": {
+                    "total": 3,
+                    "correct": 1,
+                    "incorrect": 2
+                },
+                "order": {
+                    "total": 1,
+                    "correct": 1,
+                    "incorrect": 0
+                },
+                "escalation": {
+                    "total": 2,
+                    "correct": 2,
+                    "incorrect": 0
+                }
+            }
+        }
+    },
+    "results": [
+        {
+            "test_case_id": "delivery_policy_001",
+            "question": "My order delivery is delayed. Can I receive compensation?",
+            "expected_intent": "policy_question",
+            "actual_intent": "order_lookup",
+            "intent_passed": false,
+            "escalation_required": false,
+            "order_number": "",
+            "expected_node": "rag",
+            "actual_node": "order_response",
+            "tool_selection_passed": false,
+            "status": "success"
+        },
+        {
+            "test_case_id": "delivery_policy_002",
+            "question": "My order is still in transit and the latest ETA passed yesterday. Can I get compensation now?",
+            "expected_intent": "policy_question",
+            "actual_intent": "order_lookup",
+            "intent_passed": false,
+            "escalation_required": false,
+            "order_number": "",
+            "expected_node": "rag",
+            "actual_node": "order_response",
+            "tool_selection_passed": false,
+            "status": "success"
+        },
+        {
+            "test_case_id": "delivery_policy_003",
+            "question": "Are cash on delivery orders eligible for delivery delay compensation?",
+            "expected_intent": "policy_question",
+            "actual_intent": "policy_question",
+            "intent_passed": true,
+            "escalation_required": false,
+            "order_number": "",
+            "expected_node": "rag",
+            "actual_node": "rag",
+            "tool_selection_passed": true,
+            "status": "success"
+        },
+        {
+            "test_case_id": "order_lookup_001",
+            "question": "Can you check my order HELIX-ORD-0001?",
+            "expected_intent": "order_lookup",
+            "actual_intent": "order_lookup",
+            "intent_passed": true,
+            "escalation_required": false,
+            "order_number": "HELIX-ORD-0001",
+            "expected_node": "order",
+            "actual_node": "order",
+            "tool_selection_passed": true,
+            "status": "success"
+        },
+        {
+            "test_case_id": "escalation_001",
+            "question": "I want to speak to a human agent.",
+            "expected_intent": "escalation",
+            "actual_intent": "escalation",
+            "intent_passed": true,
+            "escalation_required": true,
+            "order_number": "",
+            "expected_node": "escalation",
+            "actual_node": "escalation",
+            "tool_selection_passed": true,
+            "status": "success"
+        },
+        {
+            "test_case_id": "general_001",
+            "question": "How can I contact a human support agent?",
+            "expected_intent": "escalation",
+            "actual_intent": "escalation",
+            "intent_passed": true,
+            "escalation_required": true,
+            "order_number": "",
+            "expected_node": "escalation",
+            "actual_node": "escalation",
+            "tool_selection_passed": true,
+            "status": "success"
+        }
+    ]
+}

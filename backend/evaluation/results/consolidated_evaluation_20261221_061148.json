@@ -1,0 +1,188 @@
+{
+    "project": "Helix Support AI",
+    "evaluation_type": "Consolidated AI Evaluation",
+    "generated_at": "2026-12-21T06:11:48.255253+00:00",
+    "source_files": {
+        "custom_agent": "custom_evaluation_20261221_054352.json",
+        "order_lookup": "order_evaluation_20261221_054935.json",
+        "escalation": "escalation_evaluation_20261221_055925.json",
+        "ragas": "ragas_evaluation_20261221_051940.json"
+    },
+    "summary": {
+        "total_evaluation_cases": 30,
+        "evaluation_cases_completed": 30,
+        "evaluation_execution_failures": 0,
+        "evaluation_suites": 5,
+        "overall_execution_status": "completed",
+        "composite_quality_score": null,
+        "note": "No single composite quality score is calculated because the evaluation suites measure different capabilities."
+    },
+    "evaluations": {
+        "intent_classification": {
+            "total_cases": 6,
+            "passed": 4,
+            "failed": 2,
+            "accuracy": 0.6667,
+            "per_intent": {
+                "delivery_tracking": {
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "f1_score": 0.0,
+                    "support": 0
+                },
+                "escalation": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1_score": 1.0,
+                    "support": 2
+                },
+                "general_support": {
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "f1_score": 0.0,
+                    "support": 0
+                },
+                "order_lookup": {
+                    "precision": 0.3333,
+                    "recall": 1.0,
+                    "f1_score": 0.5,
+                    "support": 1
+                },
+                "policy_question": {
+                    "precision": 1.0,
+                    "recall": 0.3333,
+                    "f1_score": 0.5,
+                    "support": 3
+                }
+            },
+            "confusion_matrix": {
+                "delivery_tracking": {
+                    "delivery_tracking": 0,
+                    "escalation": 0,
+                    "general_support": 0,
+                    "order_lookup": 0,
+                    "policy_question": 0
+                },
+                "escalation": {
+                    "delivery_tracking": 0,
+                    "escalation": 2,
+                    "general_support": 0,
+                    "order_lookup": 0,
+                    "policy_question": 0
+                },
+                "general_support": {
+                    "delivery_tracking": 0,
+                    "escalation": 0,
+                    "general_support": 0,
+                    "order_lookup": 0,
+                    "policy_question": 0
+                },
+                "order_lookup": {
+                    "delivery_tracking": 0,
+                    "escalation": 0,
+                    "general_support": 0,
+                    "order_lookup": 1,
+                    "policy_question": 0
+                },
+                "policy_question": {
+                    "delivery_tracking": 0,
+                    "escalation": 0,
+                    "general_support": 0,
+                    "order_lookup": 2,
+                    "policy_question": 1
+                }
+            }
+        },
+        "graph_conditional_routing": {
+            "total_cases": 6,
+            "passed": 4,
+            "failed": 2,
+            "accuracy": 0.6667,
+            "route_details": {
+                "rag": {
+                    "total": 3,
+                    "correct": 1,
+                    "incorrect": 2
+                },
+                "order": {
+                    "total": 1,
+                    "correct": 1,
+                    "incorrect": 0
+                },
+                "escalation": {
+                    "total": 2,
+                    "correct": 2,
+                    "incorrect": 0
+                }
+            }
+        },
+        "ragas": {
+            "total_cases": 3,
+            "successful_cases": 3,
+            "failed_cases": 0,
+            "overall_average_score": 0.8062,
+            "metric_summary": {
+                "faithfulness": {
+                    "average_score": 0.8045,
+                    "successful_cases": 3,
+                    "failed_cases": 0
+                },
+                "answer_relevancy": {
+                    "average_score": 0.8634,
+                    "successful_cases": 3,
+                    "failed_cases": 0
+                },
+                "context_precision": {
+                    "average_score": 0.8722,
+                    "successful_cases": 3,
+                    "failed_cases": 0
+                },
+                "context_recall": {
+                    "average_score": 1.0,
+                    "successful_cases": 3,
+                    "failed_cases": 0
+                },
+                "answer_correctness": {
+                    "average_score": 0.4907,
+                    "successful_cases": 3,
+                    "failed_cases": 0
+                }
+            },
+            "note": "RAGAS successful_cases measures evaluation execution, not whether the quality score passed a threshold."
+        },
+        "order_lookup": {
+            "total_tests": 7,
+            "passed": 7,
+            "failed": 0,
+            "accuracy": 1.0,
+            "security_checks_passed": 7,
+            "security_checks_failed": 0
+        },
+        "escalation": {
+            "overall": {
+                "total": 14,
+                "passed": 14,
+                "failed": 0,
+                "accuracy": 1.0
+            },
+            "category_detection": {
+                "total": 5,
+                "passed": 5,
+                "failed": 0,
+                "accuracy": 1.0
+            },
+            "missing_information_handling": {
+                "total": 2,
+                "passed": 2,
+                "failed": 0,
+                "accuracy": 1.0
+            },
+            "ticket_workflow": {
+                "total": 7,
+                "passed": 7,
+                "failed": 0,
+                "accuracy": 1.0
+            }
+        }
+    }
+}

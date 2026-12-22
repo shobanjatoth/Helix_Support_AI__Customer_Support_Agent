@@ -1,0 +1,102 @@
+{
+    "evaluation": "escalation",
+    "timestamp": "2026-12-21T05:55:24.698405+00:00",
+    "overall_metrics": {
+        "total": 13,
+        "passed": 12,
+        "failed": 1,
+        "accuracy": 0.9231
+    },
+    "category_metrics": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "accuracy": 1.0
+    },
+    "information_metrics": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "accuracy": 1.0
+    },
+    "escalation_metrics": {
+        "total": 6,
+        "passed": 5,
+        "failed": 1,
+        "accuracy": 0.8333
+    },
+    "category_results": [
+        {
+            "test": "Delivery delay",
+            "expected": "delivery",
+            "actual": "delivery",
+            "passed": true
+        },
+        {
+            "test": "Refund request",
+            "expected": "refund",
+            "actual": "refund",
+            "passed": true
+        },
+        {
+            "test": "Payment issue",
+            "expected": "payment",
+            "actual": "payment",
+            "passed": true
+        },
+        {
+            "test": "Product issue",
+            "expected": "product",
+            "actual": "product",
+            "passed": true
+        },
+        {
+            "test": "General issue",
+            "expected": "general",
+            "actual": "general",
+            "passed": true
+        }
+    ],
+    "information_results": [
+        {
+            "test": "Missing customer ID",
+            "ticket_created": false,
+            "passed": true
+        },
+        {
+            "test": "Missing chat session ID",
+            "ticket_created": false,
+            "passed": true
+        }
+    ],
+    "escalation_results": [
+        {
+            "test": "New escalation ticket creation",
+            "passed": true,
+            "ticket_number": "HELIX-TKT-983D0D442D9B"
+        },
+        {
+            "test": "Ticket associated with correct customer",
+            "passed": true
+        },
+        {
+            "test": "Active support agent assignment",
+            "passed": true,
+            "details": "Assigned to an active support agent."
+        },
+        {
+            "test": "Existing ticket reuse",
+            "passed": false
+        },
+        {
+            "test": "Duplicate ticket prevention",
+            "passed": true,
+            "tickets_in_session": 1
+        },
+        {
+            "test": "Reject another customer's order",
+            "passed": true,
+            "tickets_created": 0
+        }
+    ]
+}

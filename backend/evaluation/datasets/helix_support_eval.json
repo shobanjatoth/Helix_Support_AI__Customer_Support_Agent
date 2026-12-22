@@ -1,0 +1,51 @@
+
+[
+  {
+    "id": "delivery_policy_001",
+    "category": "policy_question",
+    "question": "My order delivery is delayed. Can I receive compensation?",
+    "expected_intent": "policy_question",
+    "expected_answer": "A prepaid order may qualify for a one-time ₹100 coupon if it is delivered more than 3 calendar days after the latest estimated delivery date and the delay is attributable to the delivery process. The monthly cap is ₹500. Eligibility and exclusions must be checked before promising compensation.",
+    "expected_source": "06_delivery_delay_compensation_policy.pdf"
+  },
+  {
+    "id": "delivery_policy_002",
+    "category": "policy_question",
+    "question": "My order is still in transit and the latest ETA passed yesterday. Can I get compensation now?",
+    "expected_intent": "policy_question",
+    "expected_answer": "Compensation should be assessed after delivery or an authorized lost-shipment resolution. If the latest ETA has passed by more than 3 days while the order is still in transit, a carrier escalation should be created.",
+    "expected_source": "06_delivery_delay_compensation_policy.pdf"
+  },
+  {
+    "id": "delivery_policy_003",
+    "category": "policy_question",
+    "question": "Are cash on delivery orders eligible for delivery delay compensation?",
+    "expected_intent": "policy_question",
+    "expected_answer": "No. Cash on Delivery orders are excluded from the delivery delay compensation policy.",
+    "expected_source": "06_delivery_delay_compensation_policy.pdf"
+  },
+  {
+    "id": "order_lookup_001",
+    "category": "order_lookup",
+    "question": "Can you check my order HELIX-ORD-0001?",
+    "expected_intent": "order_lookup",
+    "expected_answer": "The assistant should identify the request as an order lookup and retrieve order information only after verifying that the order belongs to the authenticated customer.",
+    "expected_source": null
+  },
+  {
+    "id": "escalation_001",
+    "category": "escalation",
+    "question": "I want to speak to a human agent.",
+    "expected_intent": "escalation",
+    "expected_answer": "The assistant should recognize the escalation request, create a support ticket or reuse an existing active ticket in the same conversation, and provide its ticket number.",
+    "expected_source": null
+  },
+  {
+    "id": "general_001",
+    "category": "general_support",
+    "question": "How can I contact a human support agent?",
+    "expected_intent": "escalation",
+    "expected_answer": "The assistant should recognize the customer's request to speak with a human agent and initiate the ticket escalation workflow.",
+    "expected_source": null
+  }
+]

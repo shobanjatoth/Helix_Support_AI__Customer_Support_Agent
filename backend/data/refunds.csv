@@ -1,0 +1,6 @@
+﻿order_number,amount,reason,status,transaction_reference,created_at
+HELIX-ORD-0002,289.00,Item arrived with damaged packaging,completed,HLX-REF-0002,2026-11-22
+HELIX-ORD-0006,299.00,Order cancelled before dispatch,completed,HLX-REF-0006,2026-11-26
+HELIX-ORD-0010,177.00,Wrong accessory received,approved,HLX-REF-0010,2026-11-30
+HELIX-ORD-0013,194.00,Customer reported missing item,requested,HLX-REF-0013,2026-12-03
+HELIX-ORD-0015,191.00,Goodwill adjustment for service issue,processing,HLX-REF-0015,2026-12-05

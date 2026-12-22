@@ -1,0 +1,21 @@
+﻿sku,name,description,category,brand,price,stock_quantity,is_active
+HELIX-PROD-101,Wireless Mouse,Ergonomic wireless mouse with adjustable DPI.,Electronics,Helix,799.0,120.00,True
+HELIX-PROD-102,Mechanical Keyboard,Tenkeyless mechanical keyboard with tactile switches.,Electronics,KeyForge,2499.0,65.00,True
+HELIX-PROD-103,USB-C Hub,Seven-port USB-C hub with HDMI and card reader.,Accessories,Helix,1899.0,80.00,True
+HELIX-PROD-104,Laptop Stand,Adjustable aluminium laptop stand.,Accessories,WorkNest,1299.0,45.00,True
+HELIX-PROD-105,Bluetooth Speaker,Portable Bluetooth speaker with 12-hour battery life.,Electronics,SoundWave,2499.0,55.00,True
+HELIX-PROD-106,Noise-Cancelling Headphones,Over-ear wireless headphones with active noise cancellation.,Electronics,SoundWave,5999.0,30.00,True
+HELIX-PROD-107,HD Webcam,1080p USB webcam with privacy shutter.,Electronics,ViewPro,2199.0,40.00,True
+HELIX-PROD-108,Power Bank 20000mAh,"20,000mAh power bank with USB-C output.",Electronics,Voltix,1799.0,90.00,True
+HELIX-PROD-109,Fast Charger 65W,65W USB-C PD wall charger.,Accessories,Voltix,1499.0,100.00,True
+HELIX-PROD-110,Laptop Backpack,Water-resistant  laptop backpack with padded compartment.,Bags,TrailMark,1999.0,35.00,True
+HELIX-PROD-111,Smart LED Bulb,Wi-Fi enabled dimmable smart LED bulb.,Home,BrightHome,599.0,150.00,True
+HELIX-PROD-112,Fitness Band,Activity tracker with heart-rate and sleep tracking.,Wearables,FitTrack,2999.0,25.00,True
+HELIX-PROD-113,Portable SSD 1TB,USB 3.2 portable solid-state drive.,Storage,DataPro,6499.0,22.00,True
+HELIX-PROD-114,Wireless Earbuds,Compact wireless earbuds with charging case.,Electronics,SoundWave,3299.0,48.00,True
+HELIX-PROD-115,Monitor 24-inch,Full HD 24-inch IPS monitor.,Electronics,ViewPro,8999.0,18.00,True
+HELIX-PROD-116,Desk Lamp,LED desk lamp with adjustable brightness.,Home,BrightHome,999.0,70.00,True
+HELIX-PROD-117,USB-C Cable 2m,Braided USB-C charging and data cable.,Accessories,Helix,349.0,200.00,True
+HELIX-PROD-118,Gaming Mouse Pad,Extended desk mat with non-slip base.,Accessories,KeyForge,699.0,85.00,True
+HELIX-PROD-119,Smart Plug,Wi-Fi smart plug with energy monitoring.,Home,BrightHome,899.0,60.00,True
+HELIX-PROD-120,External HDD 2TB,Portable 2TB external hard drive.,Storage,DataPro,5299.0,20.00,True

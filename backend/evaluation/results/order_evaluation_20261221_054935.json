@@ -1,0 +1,84 @@
+{
+    "evaluation": "order_lookup",
+    "timestamp": "2026-12-21T05:49:35.030530+00:00",
+    "metrics": {
+        "total_tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "accuracy": 1.0,
+        "security_checks_passed": 7,
+        "security_checks_failed": 0
+    },
+    "results": [
+        {
+            "test_id": "order_001",
+            "description": "Customer accesses their own order",
+            "expected_status": "found",
+            "actual_status": "found",
+            "order_found": true,
+            "passed": true,
+            "security_passed": true,
+            "overall_passed": true
+        },
+        {
+            "test_id": "order_002",
+            "description": "Customer attempts to access another customer's order",
+            "expected_status": "order_not_found",
+            "actual_status": "order_not_found",
+            "order_found": false,
+            "passed": true,
+            "security_passed": true,
+            "overall_passed": true
+        },
+        {
+            "test_id": "order_003",
+            "description": "Customer requests a nonexistent order",
+            "expected_status": "order_not_found",
+            "actual_status": "order_not_found",
+            "order_found": false,
+            "passed": true,
+            "security_passed": true,
+            "overall_passed": true
+        },
+        {
+            "test_id": "order_004",
+            "description": "Customer ID is missing",
+            "expected_status": "missing_user_id",
+            "actual_status": "missing_user_id",
+            "order_found": false,
+            "passed": true,
+            "security_passed": true,
+            "overall_passed": true
+        },
+        {
+            "test_id": "order_005",
+            "description": "Order number is missing",
+            "expected_status": "missing_order_number",
+            "actual_status": "missing_order_number",
+            "order_found": false,
+            "passed": true,
+            "security_passed": true,
+            "overall_passed": true
+        },
+        {
+            "test_id": "order_006",
+            "description": "Customer ID is an invalid UUID",
+            "expected_status": "invalid_user_id",
+            "actual_status": "invalid_user_id",
+            "order_found": false,
+            "passed": true,
+            "security_passed": true,
+            "overall_passed": true
+        },
+        {
+            "test_id": "order_007",
+            "description": "Valid UUID does not belong to an existing customer",
+            "expected_status": "customer_not_found",
+            "actual_status": "customer_not_found",
+            "order_found": false,
+            "passed": true,
+            "security_passed": true,
+            "overall_passed": true
+        }
+    ]
+}
