@@ -1,5 +1,3 @@
-# Helix-Support-AI (Customer_Support_Agent)
-
 # Helix Support AI – Multi-Agent Customer Support Platform
 
 An AI-powered customer support platform built with **FastAPI, React, LangGraph, RAG, and Large Language Models (LLMs)**. The system uses a supervisor-based multi-agent architecture to organize customer-support tasks such as order lookup, policy assistance, refund eligibility assessment, and human-agent escalation.
